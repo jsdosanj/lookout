@@ -33,7 +33,7 @@ const features = [
   { icon: '◆', title: 'Plain-English health', body: 'Every server reads ok / warning / critical with the reason spelled out — “disk /data is 94% full” — not a wall of metrics.' },
   { icon: '◆', title: 'Bring your own checks', body: 'Nagios-plugin compatible, plus drop-in custom plugins. The whole existing ecosystem works on day one.' },
   { icon: '◆', title: 'Built-in alerting', body: 'Rules per server and severity, delivered to Slack, Teams, or any webhook — with dedupe, flap-damping, escalation, and recovery notices, all set from the dashboard.' },
-  { icon: '◆', title: 'Open source (Apache-2.0)', body: 'Self-host the whole thing for free, forever. Your infrastructure, your data. Or let us host it for you.' },
+  { icon: '◆', title: 'Open source (Apache-2.0)', body: 'Apache-2.0 licensed source. Self-hosted and managed deployments are planned; Lookout is in development.' },
   { icon: '◆', title: 'Secure by design', body: 'Outbound-only agents, least privilege, no shell calls, constant-time auth — built to meet the standards it measures.' },
 ];
 const steps = [
@@ -56,7 +56,7 @@ const steps = [
         <p class="mx-auto mt-6 max-w-2xl text-pretty text-lg text-slate-300">
           Lookout is open-source infrastructure monitoring built for humans. Drop a tiny agent on any server, get a
           plain-English health dashboard for your whole fleet, and get warned in Slack or Teams before it breaks.
-          <span class="text-white">Self-host it free, managed by us, or deployed on-prem.</span>
+          <span class="text-white">Self-hosted, managed, or on-prem — currently in development.</span>
         </p>
         <div class="mt-9 flex flex-wrap items-center justify-center gap-3">
           <a href={`${base}pricing/`} class="rounded-xl bg-gradient-to-r from-indigo-500 to-fuchsia-500 px-6 py-3 font-semibold text-white shadow-lg shadow-indigo-500/25 transition hover:opacity-90">See pricing →</a>
