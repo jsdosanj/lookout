@@ -11,7 +11,7 @@ const BUILD_DATE = new Date('2026-07-07');
 function sitemapPriority(url) {
   const path = new URL(url).pathname;
   if (path === '/') return { changefreq: 'weekly', priority: 1.0 };
-  if (path === '/pricing/' || path === '/why/') return { changefreq: 'monthly', priority: 0.8 };
+  if (path === '/why/') return { changefreq: 'monthly', priority: 0.8 };
   if (path.startsWith('/docs/')) return { changefreq: 'monthly', priority: 0.6 };
   if (path === '/contact/') return { changefreq: 'monthly', priority: 0.5 };
   if (path === '/ai-policy/') return { changefreq: 'yearly', priority: 0.3 };
