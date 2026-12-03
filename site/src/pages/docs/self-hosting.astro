@@ -8,7 +8,7 @@ const description = 'Deploy the entire Lookout stack inside your own network wit
 
 <Docs title={title} description={description}>
   <h1>On-prem deployment</h1>
-  <p>On the <a href={`${base}pricing/`}>Enterprise plan</a> you can run the whole Lookout stack inside your own network — the control plane and the agents — so your monitoring data never leaves your infrastructure. On-prem is a paid deployment option; <a href={CONTACT_HREF}>contact sales</a> to get the on-prem distribution and license.</p>
+  <p>With an on-prem deployment you can run the whole Lookout stack inside your own network — the control plane and the agents — so your monitoring data never leaves your infrastructure. On-prem is planned; Lookout is currently in development.</p>
 
   <h2>The shape of it</h2>
   <ul>
@@ -42,5 +42,5 @@ cloudflared tunnel --url http://localhost:8080`}</code></pre>
 sudo systemctl restart lookout-server   # if you run it as a service`}</code></pre>
 
   <h2>Prefer not to run servers?</h2>
-  <p>Our managed plans run all of the above for you, with no infrastructure to maintain — see <a href={`${base}pricing/`}>pricing</a>.</p>
+  <p>Our managed plans run all of the above for you, with no infrastructure to maintain.</p>
 </Docs>
